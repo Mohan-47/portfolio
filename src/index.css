@@ -1,0 +1,69 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;700&family=Space+Grotesk:wght@500;700&display=swap");
+
+@import "tailwindcss";
+
+::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+html {
+  scrollbar-width: none;
+  scroll-behavior: smooth;
+}
+
+/* IE/Edge Legacy */
+html {
+  -ms-overflow-style: none;
+}
+
+@theme {
+  /* base */
+  --color-background: #000000;
+  --color-surface: #121212;
+  --color-surface-elevated: #2a2a2a;
+
+  --color-border: #353534;
+  --color-border-strong: #4d4354;
+
+  /* Text */
+  --color-text-primary: #e5e2e1;
+  --color-text-secondary: #cfc2d6;
+  --color-text-muted: #988d9f;
+
+  /* Primary (Purple Identity) */
+  --color-primary: #ddb7ff;
+  --color-primary-strong: #b76dff;
+  --color-primary-deep: #400071;
+
+  /* Secondary (Amber - CONTROLLED) */
+  --color-secondary: #ffb95f;
+  --color-secondary-strong: #ee9800;
+
+  /* Semantic */
+  --color-success: #22c55e;
+  --color-error: #ffb4ab;
+
+  --font-heading: "Space Grotesk", sans-serif;
+  --font-body: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+
+  --text-headline-lg: 32px;
+  --text-headline-md: 24px;
+  --text-body-lg: 16px;
+  --text-body-md: 14px;
+  --text-label: 12px;
+
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  --space-unit: 4px;
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
